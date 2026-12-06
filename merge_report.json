@@ -90,6 +90,7 @@
   "com.banjixiaoguanjia.app/局部广告-应用内广告卡片 rules 为空或类型错误(未启用占位组, 已跳过)",
   "com.boohee.one/全屏广告-发现页广告弹窗 rules 为空或类型错误(未启用占位组, 已跳过)",
   "com.bilibili.studio/权限提示-通知权限请求 rules 为空或类型错误(未启用占位组, 已跳过)",
+  "tv.danmaku.bili/功能类-自动点击评论区的[展开更多评论] rules 为空或类型错误(未启用占位组, 已跳过)",
   "tv.danmaku.bili/全屏广告-完善信息弹窗 rules 为空或类型错误(未启用占位组, 已跳过)",
   "com.ddyc.lotterytool/权限提示-请求推送通知弹窗 rules 为空或类型错误(未启用占位组, 已跳过)",
   "com.ygkj.chelaile.standard/功能类-自动选第1个车🚗 rules 为空或类型错误(未启用占位组, 已跳过)",
@@ -227,7 +228,7 @@
   "com.sldv.okstuffx/广告弹窗自动关闭 组名不匹配任何分类(将不被分类开关管理)"
  ],
  "infos": [
-  "源 [linarm] id=667 v654 apps=1021 解析通过",
+  "源 [linarm] id=667 v655 apps=1021 解析通过",
   "[linarm] com.google.android.apps.bard 组 '其他-⚠️请移步至Google应用规则页(壳App)' 无有效规则, 丢弃",
   "[linarm] com.rosan.installer.x 组 '其他-⚠️请移步软件包安装程序' 无有效规则, 丢弃",
   "[linarm] com.rosan.installer.x.revived 组 '其他-⚠️请移步软件包安装程序' 无有效规则, 丢弃",
@@ -261,15 +262,15 @@
   "同名遮蔽合计 879 处(全局组让位应用专属组, GKD 官方机制, 非错误)"
  ],
  "stats": {
-  "groups_new": 3656,
-  "src_linarm_rules": 4055,
+  "groups_new": 3657,
+  "src_linarm_rules": 4057,
   "empty_groups_dropped": 4,
   "src_mengnian_rules": 1539,
-  "groups_merged": 1468,
+  "groups_merged": 1467,
   "src_ganlinte_rules": 1990,
   "src_aoguai_rules": 702,
   "src_tv_rules": 2,
-  "keyless_rules": 3102,
+  "keyless_rules": 3100,
   "splash_rules": 515,
   "dup_rules_dropped": 1662,
   "splash_zero_actionDelay": 3,
@@ -277,8 +278,8 @@
   "splash_skip_patched": 1
  },
  "apps": 1079,
- "groups": 3657,
- "rules": 6635,
- "bytes": 2679105,
- "version": 20261205
+ "groups": 3658,
+ "rules": 6637,
+ "bytes": 2680494,
+ "version": 20261206
 }
