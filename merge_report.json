@@ -221,14 +221,13 @@
   "com.UCMobile/全屏广告-请求通知权限弹窗 rules 为空或类型错误(未启用占位组, 已跳过)",
   "com.UCMobile/全屏广告-请求添加桌面快捷方式权限弹窗 rules 为空或类型错误(未启用占位组, 已跳过)",
   "com.vivo.browser/全屏广告-免流提示 rules 为空或类型错误(未启用占位组, 已跳过)",
-  "com.snda.wifilocating/局部广告-“我的”界面广告卡片 rules 为空或类型错误(未启用占位组, 已跳过)",
   "com.twitter.android/全屏广告-关闭[开启个性化广告]弹窗 rules 为空或类型错误(未启用占位组, 已跳过)",
   "com.zhaopin.social/全屏广告-社区-弹窗广告 rules 为空或类型错误(未启用占位组, 已跳过)",
   "w2a.app.iptv800.com/广告弹窗自动关闭 组名不匹配任何分类(将不被分类开关管理)",
   "com.sldv.okstuffx/广告弹窗自动关闭 组名不匹配任何分类(将不被分类开关管理)"
  ],
  "infos": [
-  "源 [linarm] id=667 v661 apps=1023 解析通过",
+  "源 [linarm] id=667 v663 apps=1024 解析通过",
   "[linarm] com.google.android.apps.bard 组 '其他-⚠️请移步至Google应用规则页(壳App)' 无有效规则, 丢弃",
   "[linarm] com.rosan.installer.x 组 '其他-⚠️请移步软件包安装程序' 无有效规则, 丢弃",
   "[linarm] com.rosan.installer.x.revived 组 '其他-⚠️请移步软件包安装程序' 无有效规则, 丢弃",
@@ -262,24 +261,24 @@
   "同名遮蔽合计 881 处(全局组让位应用专属组, GKD 官方机制, 非错误)"
  ],
  "stats": {
-  "groups_new": 3663,
-  "src_linarm_rules": 4064,
+  "groups_new": 3669,
+  "src_linarm_rules": 4072,
   "empty_groups_dropped": 4,
   "src_mengnian_rules": 1539,
-  "groups_merged": 1466,
+  "groups_merged": 1465,
   "src_ganlinte_rules": 1990,
   "src_aoguai_rules": 702,
   "src_tv_rules": 2,
-  "keyless_rules": 3103,
+  "keyless_rules": 3108,
   "splash_rules": 515,
-  "dup_rules_dropped": 1660,
+  "dup_rules_dropped": 1657,
   "splash_zero_actionDelay": 3,
   "splash_zero_matchDelay": 2,
   "splash_skip_patched": 1
  },
- "apps": 1081,
- "groups": 3664,
- "rules": 6646,
- "bytes": 2685649,
- "version": 20261214
+ "apps": 1082,
+ "groups": 3670,
+ "rules": 6657,
+ "bytes": 2690125,
+ "version": 20261215
 }
