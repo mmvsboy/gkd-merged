@@ -227,7 +227,7 @@
   "com.sldv.okstuffx/广告弹窗自动关闭 组名不匹配任何分类(将不被分类开关管理)"
  ],
  "infos": [
-  "源 [linarm] id=667 v672 apps=1026 解析通过",
+  "源 [linarm] id=667 v673 apps=1026 解析通过",
   "[linarm] com.google.android.apps.bard 组 '其他-⚠️请移步至Google应用规则页(壳App)' 无有效规则, 丢弃",
   "[linarm] com.rosan.installer.x 组 '其他-⚠️请移步软件包安装程序' 无有效规则, 丢弃",
   "[linarm] com.rosan.installer.x.revived 组 '其他-⚠️请移步软件包安装程序' 无有效规则, 丢弃",
@@ -255,21 +255,21 @@
   "全局组 '开屏广告' 按 disableIfAppGroupMatch='开屏广告' 在 230 个 App 内自动停用(防重复点击): com.algermusic.app, info.muge.appshare, com.hongjing.avmini, com.danlan.xiaolan, make.more.r2d2.cellular_z, net.csdn.csdnplus, com.eco.global.app, com.zyyx.gogoalorg...",
   "全局组 '更新提示' 按 disableIfAppGroupMatch='更新提示' 在 279 个 App 内自动停用(防重复点击): com.fiveplay, com.attempt.afusekt, info.muge.appshare, make.more.r2d2.cellular_z, net.csdn.csdnplus, com.fewwind.flowmark, com.igpsport.igpsportandroid, xxx.pornhub.fuck...",
   "全局组 '青少年模式' 按 disableIfAppGroupMatch='青少年模式' 在 42 个 App 内自动停用(防重复点击): com.gotokeep.keep, com.taptap, com.qiyi.video, com.aiwu.market, tv.danmaku.bilibilihd, com.xxwolo.cc5, com.kuangxiangciweimao.novel, com.dongqiudi.news...",
-  "全局组 '评价提示' 按 disableIfAppGroupMatch='评价提示' 在 69 个 App 内自动停用(防重复点击): com.azure.authenticator, com.bilibili.app.in, net.csdn.csdnplus, com.ca.fantuan.customer, ai.x.grok, com.moonshot.kimichat, com.adobe.psmobile, org.readera...",
+  "全局组 '评价提示' 按 disableIfAppGroupMatch='评价提示' 在 70 个 App 内自动停用(防重复点击): com.azure.authenticator, com.bilibili.app.in, net.csdn.csdnplus, com.ca.fantuan.customer, ai.x.grok, com.moonshot.kimichat, com.adobe.psmobile, org.readera...",
   "全局组 '通知提示' 按 disableIfAppGroupMatch='通知提示' 在 74 个 App 内自动停用(防重复点击): dulang.chatai.can, info.muge.appshare, com.bilibili.app.in, com.openai.chatgpt, com.example.robortx.clousx6F, com.panaceasoft.pswallpaper, com.microsoft.emmx, xxx.pornhub.fuck...",
   "全局组 '权限提示' 按 disableIfAppGroupMatch='权限提示' 在 188 个 App 内自动停用(防重复点击): com.fiveplay, com.bilibili.app.in, net.csdn.csdnplus, com.microsoft.emmx, com.ca.fantuan.customer, com.vgjump.jump, com.moonshot.kimichat, cn.soulapp.android...",
-  "同名遮蔽合计 882 处(全局组让位应用专属组, GKD 官方机制, 非错误)"
+  "同名遮蔽合计 883 处(全局组让位应用专属组, GKD 官方机制, 非错误)"
  ],
  "stats": {
-  "groups_new": 3688,
-  "src_linarm_rules": 4107,
+  "groups_new": 3692,
+  "src_linarm_rules": 4118,
   "empty_groups_dropped": 4,
   "src_mengnian_rules": 1539,
-  "groups_merged": 1465,
+  "groups_merged": 1464,
   "src_ganlinte_rules": 1990,
   "src_aoguai_rules": 702,
   "src_tv_rules": 2,
-  "keyless_rules": 3123,
+  "keyless_rules": 3127,
   "splash_rules": 516,
   "dup_rules_dropped": 1647,
   "splash_zero_actionDelay": 3,
@@ -277,8 +277,8 @@
   "splash_skip_patched": 1
  },
  "apps": 1084,
- "groups": 3689,
- "rules": 6702,
- "bytes": 2711438,
- "version": 20261229
+ "groups": 3693,
+ "rules": 6713,
+ "bytes": 2717491,
+ "version": 20261230
 }
