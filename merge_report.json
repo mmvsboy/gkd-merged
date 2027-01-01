@@ -1,6 +1,10 @@
 {
  "errors": [],
  "warns": [
+  "[linarm] info.muge.appshare/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
+  "[linarm] info.muge.appshare/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
+  "[linarm] info.muge.appshare/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
+  "[linarm] info.muge.appshare/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
   "应用 com.google.android.apps.bard 合并后无有效规则组, 丢弃",
   "应用 com.rosan.installer.x 合并后无有效规则组, 丢弃",
   "[linarm] com.tencent.mobileqq/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
@@ -23,6 +27,10 @@
   "[ganlinte] org.gushiwen.gushiwen/全屏广告-应用内广告弹窗 preKeys 引用 key=1 跨规则组且未经 scopeKeys 关联(GKD 无法解析), 已删除",
   "[ganlinte] org.gushiwen.gushiwen/全屏广告-应用内广告弹窗 preKeys 引用 key=1 跨规则组且未经 scopeKeys 关联(GKD 无法解析), 已删除",
   "[ganlinte] com.huawei.android.totemweather/局部广告-卡片式广告 preKeys 引用 key=0 跨规则组且未经 scopeKeys 关联(GKD 无法解析), 已删除",
+  "[linarm] cn.xiaochuankeji.zuiyouLite/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
+  "[linarm] cn.xiaochuankeji.zuiyouLite/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
+  "[linarm] cn.xiaochuankeji.zuiyouLite/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
+  "[linarm] cn.xiaochuankeji.zuiyouLite/开屏广告 actionMaximumKey 引用 key=0 在源内不存在, 已删除",
   "[linarm] com.luna.music/功能类-全自动看广告领VIP_单日 preKeys 引用 key=1 跨规则组且未经 scopeKeys 关联(GKD 无法解析), 已删除",
   "[linarm] com.jk.fitness/其他-开屏误触后的返回操作 preKeys 引用 key=2 在源内不存在(GKD 同样无法解析), 已删除",
   "[linarm] com.jk.fitness/其他-开屏误触后的返回操作 preKeys 引用 key=2 在源内不存在(GKD 同样无法解析), 已删除",
@@ -227,7 +235,7 @@
   "com.sldv.okstuffx/广告弹窗自动关闭 组名不匹配任何分类(将不被分类开关管理)"
  ],
  "infos": [
-  "源 [linarm] id=667 v673 apps=1026 解析通过",
+  "源 [linarm] id=667 v674 apps=1026 解析通过",
   "[linarm] com.google.android.apps.bard 组 '其他-⚠️请移步至Google应用规则页(壳App)' 无有效规则, 丢弃",
   "[linarm] com.rosan.installer.x 组 '其他-⚠️请移步软件包安装程序' 无有效规则, 丢弃",
   "[linarm] com.rosan.installer.x.revived 组 '其他-⚠️请移步软件包安装程序' 无有效规则, 丢弃",
@@ -261,24 +269,24 @@
   "同名遮蔽合计 883 处(全局组让位应用专属组, GKD 官方机制, 非错误)"
  ],
  "stats": {
-  "groups_new": 3692,
-  "src_linarm_rules": 4118,
+  "groups_new": 3693,
+  "src_linarm_rules": 4142,
   "empty_groups_dropped": 4,
   "src_mengnian_rules": 1539,
   "groups_merged": 1464,
   "src_ganlinte_rules": 1990,
   "src_aoguai_rules": 702,
   "src_tv_rules": 2,
-  "keyless_rules": 3127,
-  "splash_rules": 516,
+  "keyless_rules": 3126,
+  "splash_rules": 539,
   "dup_rules_dropped": 1647,
   "splash_zero_actionDelay": 3,
   "splash_zero_matchDelay": 2,
   "splash_skip_patched": 1
  },
  "apps": 1084,
- "groups": 3693,
- "rules": 6713,
- "bytes": 2717491,
- "version": 20261230
+ "groups": 3694,
+ "rules": 6737,
+ "bytes": 2734599,
+ "version": 20270101
 }
